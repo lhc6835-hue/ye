@@ -401,7 +401,6 @@ export class Game {
     }
     this.mode = "cut";
     this.Kvel.set(0, 0, 0);
-    sfx.impact("glass", 0.12, this.cut.pitch, this.pan(Kc));
     return true;
   }
 

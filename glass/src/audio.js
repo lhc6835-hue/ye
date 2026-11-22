@@ -305,8 +305,6 @@ export function bite(pitch = 1, pan = 0) {
   play(s, { offset: (onsets[s] || [0])[0], dur: 0.22, attack: 0.008, rate: 0.78 * Math.sqrt(pitch), gain: 0.8, lp: 9000, pan, wet: 0.3 });
   const g = pick(GROUPS.grain);
   play(g, { offset: (onsets[g] || [0])[0], dur: 0.11, attack: 0.005, rate: 0.7, gain: 0.32, lp: 8000, pan, wet: 0.3 });
-  metalClick(0.85, pan);
-  tinkle(0.7, pan);
 }
 
 /** A crisp, tiny sparkle of glass: a 25-60 ms slice of a glass ring, placed somewhere in the stereo field. */
