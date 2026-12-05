@@ -19,6 +19,40 @@
   },
   "games": [
     {
+      "id": "game-2612050401",
+      "title": "버거 콜렉터",
+      "subtitle": "",
+      "status": "beta",
+      "version": "",
+      "featured": true,
+      "color": "#4ce8d8",
+      "genre": [],
+      "platforms": [
+        "web"
+      ],
+      "players": "1P",
+      "released": "",
+      "updated": "2026-12-05",
+      "cover": "assets/covers/game-2612050401-20261205040139.gif",
+      "description": "",
+      "controls": [],
+      "links": {
+        "play": "https://burger-collertor.celesta.workers.dev/",
+        "download": "",
+        "source": ""
+      },
+      "changelog": [
+        {
+          "version": "",
+          "date": "2026-12-05",
+          "status": "beta",
+          "notes": [
+            "첫 공개"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mobius",
       "title": "Möbius",
       "subtitle": "",
