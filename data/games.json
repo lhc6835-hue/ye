@@ -328,18 +328,18 @@
       "id": "parry-cube",
       "title": "Parry Cube",
       "subtitle": "",
-      "status": "beta",
-      "version": "",
+      "status": "release",
+      "version": "1.1.0",
       "featured": true,
       "color": "#4ce8d8",
       "genre": [],
       "platforms": [
         "web"
       ],
-      "players": "1P",
+      "players": "2P",
       "released": "",
-      "updated": "2026-11-20",
-      "cover": "assets/covers/parry-cube-20261120091553.gif",
+      "updated": "2026-12-24",
+      "cover": "assets/covers/parry-cube-20261224022535.gif",
       "description": "",
       "controls": [],
       "links": {
@@ -348,6 +348,15 @@
         "source": "https://github.com/lhc6835-hue/Axenfall"
       },
       "changelog": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-24",
+          "status": "release",
+          "notes": [
+            "- 배경 업데이트",
+            "- 무기, 직업 각성 업데이트"
+          ]
+        },
         {
           "version": "",
           "date": "2026-11-20",
